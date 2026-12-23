@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="#" class="logo">Michael Ojimah</a>
+            <button class="menu-toggle" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+       <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-intro">WEB DEVELOPER</p>
+
+                <h1>Building digital experiences that make a difference.</h1>
+
+                <p class="hero-description">
+                    I'm focused on creating responsive websites and practical 
+                    web applications that help businesses connect with their customers.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="hero-button">View My Work</a>
+
+                    <a href="#contact" class="hero-link">Let's Talk</a>
+                </div>
+
+            </div>
+
+            <div class="hero-preview">
+
+                <div class="preview-label">FEATURED WORK</div>
+                <a href="#projects" class="featured-project-link">
+                    <img
+                        src="images/careerpilot.png"
+                        alt="CareerPilot website preview"
+                        class="featured-project-image"
+                    >
+                </a>
+                <p class="featured-project-caption">
+                    CareerPilot — International Job Platform
+                </p>
+            </div>
+
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-content">
+                <p class="section-label">ABOUT ME</p>
+
+                <h2>Turning ideas into practical digital solutions.</h2>
+
+                <p>
+                    I'm a web developer focused on building clean, responsive websites
+                    and practical web applications. I enjoy solving problems, learning
+                    new technologies and creating digital solutions that help businesses
+                    connect with customers, improve their operations and grow their
+                    online presence.
+                </p>
+            </div>
+            <div class="about-visual">
+                <svg viewBox="0 0 100 100" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 12C33 12 21 25 21 41C21 52 27 59 34 67V76H66V67C73 59 79 52 79 41C79 25 67 12 50 12Z"
+                        stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M36 84H64M40 92H60"
+                        stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round"/>
+                    <path d="M50 1V7M9 41H15M85 41H91M21 12L26 18M79 12L74 18"
+                        stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round"/>
+                </svg>
+            </div>
+        </section>
+                <section class="skills" id="skills">
+            <div class="skills-container">
+                <p class="section-label">MY SKILLS</p>
+
+                <h2>Technologies I work with.</h2>
+
+                <div class="skills-list">
+                    <span class="html-skill">HTML</span>
+                    <span class="css-skill">CSS</span>
+                    <span class="js-skill">JavaScript</span>
+                    <span class="typescript-skill">TypeScript</span>
+                    <span class="nextjs-skill">Next.js</span>
+                    <span class="prisma-skill">Prisma</span>
+                    <span class="supabase-skill">Supabase</span>
+                    <span class="git-skill">Git & GitHub</span>
+                    <span class="responsive-skill">Responsive Design</span>
+                </div>
+            </div>
+        </section>
+        <section class="projects" id="projects">
+            <div class="projects-container">
+                <p class="section-label">MY WORK</p>
+
+                <h2>Selected Projects</h2>
+
+                <div class="projects-grid">
+
+                    <div class="project-card">
+                        <div class="project-image careerpilot">
+                            <img src="images/careerpilot.png" alt="CareerPilot landing page preview">
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-number">01 / 03</p>
+                            <p class="project-category">FULL-STACK WEB APPLICATION</p>
+                            <h3>CareerPilot</h3>
+                            <p>
+                                A full-stack international job platform built to make it easier
+                                for Africans to discover and access employment opportunities
+                                abroad. The platform brings together job seekers, employers,
+                                and administrators in one connected recruitment system.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Candidate and employer dashboards</li>
+                                <li>Job management and application workflows</li>
+                                <li>Resume builder and administration tools</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span class="nextjs-tag">Next.js</span>
+                                <span class="typescript-tag">TypeScript</span>
+                                <span class="prisma-tag">Prisma</span>
+                                <span class="supabase-tag">Supabase</span>
+                            </div>
+                            <a href="https://careerpilotjobs.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                                View Live Project →
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/arte-madera.png" alt="Arte Madera website preview">
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-number">02 / 03</p>
+                            <p class="project-category">BUSINESS WEBSITE</p>
+                            <h3>Arte Madera</h3>
+                            <p>
+                                A responsive business website developed for a furniture and
+                                interior design brand. It provides a digital storefront where
+                                visitors can explore furniture products, discover services,
+                                and view the brand's work.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Furniture product showcase and gallery</li>
+                                <li>Responsive layout for mobile and desktop</li>
+                                <li>Organised presentation of business services</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span class="html-tag">HTML</span>
+                                <span class="css-tag">CSS</span>
+                                <span class="js-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/portfolio.png" alt="Personal developer portfolio website preview">
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-number">03 / 03</p>
+                            <p class="project-category">PERSONAL PORTFOLIO WEBSITE</p>
+                            <h3>Developer Portfolio</h3>
+                            <p>
+                                A personal portfolio website developed to showcase my
+                                web development skills, selected projects and professional
+                                background in a clean, responsive layout.
+                            </p>
+
+                            <ul class="project-highlights">
+                                <li>Responsive design for desktop and mobile</li>
+                                <li>Interactive navigation and user interface</li>
+                                <li>Functional contact and email-copy features</li>
+                            </ul>
+
+                            <div class="project-tech">
+                                <span class="html-tag">HTML</span>
+                                <span class="css-tag">CSS</span>
+                                <span class="js-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <div class="contact-container">
+                <p class="section-label">GET IN TOUCH</p>
+
+                <h2>Let's build something meaningful.</h2>
+
+                <p>
+                    I'm open to web development projects, collaborations and opportunities 
+                    to create useful digital experiences for businesses and individuals.
+                </p>
+
+                <a href="mailto:michaelojimah1@gmail.com" class="contact-button">
+                    Send Me an Email
+                </a>
+
+                <button type="button" class="copy-email-button" id="copy-email">
+                    Copy Email Address
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Michael Ojimah. All rights reserved.</p>
+
+        <a href="#home" class="back-to-top">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
